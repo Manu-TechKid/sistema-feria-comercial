@@ -1,0 +1,28 @@
+# Configuración
+config/config.php
+
+# Archivos subidos
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Logs
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Composer
+/vendor/
+composer.lock
+
+# Node
+/node_modules/
+npm-debug.log
